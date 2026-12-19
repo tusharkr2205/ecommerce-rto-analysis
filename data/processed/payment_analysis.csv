@@ -1,0 +1,6 @@
+payment_type,total_orders,failed_orders,failure_rate_pct
+boleto,19784,245,1.2383744439951476
+credit_card,76505,887,1.1594013463172341
+debit_card,1528,13,0.8507853403141361
+not_defined,3,3,100.0
+voucher,3866,121,3.1298499741334718

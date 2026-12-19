@@ -1,0 +1,18 @@
+# Python virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+
+# macOS
+.DS_Store
+
+# Large raw dataset excluded from GitHub
+data/raw/olist_geolocation_dataset.csv
