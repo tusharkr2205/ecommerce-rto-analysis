@@ -116,6 +116,6 @@ ecommerce-rto-analysis/
 
 ## Author
 
-Tushar Kumar  
+*Tushar Kumar*  
 B.Tech, Electronics and Communication Engineering  
 Interested in Data Analytics, Python, SQL, and Business Intelligence.
