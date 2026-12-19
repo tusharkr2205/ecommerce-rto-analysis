@@ -65,7 +65,7 @@ The Tableau dashboard provides an overview of:
 - Seller performance by risk category
 - Top sellers by failure rate
 
-*Dashboard screenshot will be added here.*
+![E-commerce RTO and Seller Performance Dashboard](dashboard/dashboard.png)
 
 ## Dataset
 
