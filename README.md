@@ -14,6 +14,19 @@ The objective is to use Python, SQL, and Tableau to uncover business insights an
 - Evaluate seller performance and identify high-risk sellers.
 - Analyze the relationship between delivery delays and customer satisfaction.
 - Develop actionable business recommendations based on the findings.
+
+
+## Key Findings
+
+- **Overall failed-fulfillment rate:** 1.24% across 99,441 orders (1,234 failed orders).
+- **Payment methods:** Voucher payments had the highest failure rate at 3.13%, compared with 1.16% for credit cards.
+- **Price bands:** Very high-value orders had a 0.65% failure rate, compared with 0.41%–0.47% across the other bands.
+- **Seller performance:** High-risk sellers averaged a 2.91% failure rate, compared with 0.01% for low-risk sellers.
+- **Delivery experience:** Late-delivered review records had an average rating of 2.57, compared with 4.29 for early deliveries.
+
+**Statistical note:** Payment method and price band showed statistically significant but very weak associations with failed fulfillment. Delivery delays showed a much stronger relationship with lower customer ratings.
+
+
 ## Tools & Technologies
 
 - **Python:** Pandas, NumPy, SciPy, Matplotlib
@@ -58,6 +71,7 @@ Statistical association does not imply causation.
 These recommendations are exploratory and should be validated with additional operational data before implementation.
 ## Dashboard
 
+[Download Tableau Workbook](dashboard/Ecommerce_RTO_Seller_Analysis.twbx)
 The Tableau dashboard provides an overview of:
 - Overall order volume and failed-fulfillment rate
 - Monthly failed-fulfillment trends
